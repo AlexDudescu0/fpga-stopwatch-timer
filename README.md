@@ -1,6 +1,6 @@
 # FPGA Stopwatch & Countdown Timer (VHDL)
 
-A multifunctional digital timekeeping system implemented in VHDL on the **Digilent Nexys A7-100T** FPGA (`xa7a100tcsg324-2I`). The design uses a strictly synchronous Control Unit / Execution Unit (CU/EU) architecture to provide both a high-precision stopwatch with lap capture and a programmable countdown timer.
+A multifunctional digital timekeeping system implemented in VHDL on the **Digilent Nexys A7-100T** FPGA (`xa7a100tcsg324-2I`). The design uses a strictly synchronous Control Unit / Execution Unit (CU/EU) architecture to provide both a high-precision stopwatch with lap capture and a programmable countdown timer. Developed for the Digital Systems Design laboratory at the Technical University of Cluj-Napoca
 
 ---
 
